@@ -1,0 +1,38 @@
+name: Bug
+description: Quelque chose ne fonctionne pas comme prévu (détection, rendu, arcade, interface)
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Ce qui se passe
+      description: Décris le problème observé et le comportement attendu à la place.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. Ouvrir l'entraînement (ou le mode Arcade)
+        2. Effectuer le signe ou le geste ...
+        3. Observer ...
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Navigateur et appareil
+      placeholder: "ex. Chrome 131 sur Windows 11, Safari sur iPhone"
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: Mode d'exécution
+      options:
+        - Démo GitHub Pages
+        - Local (`npm run dev` / `npm run dev:reseau`)
+        - Banc de rejeu (`?banc`)
+    validations:
+      required: true

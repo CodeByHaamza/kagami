@@ -1,0 +1,23 @@
+name: Proposition
+description: Proposer une technique, un effet, un geste du corps ou un nouveau pack d'anime
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: L'idée
+      description: Ce que cette contribution ajoute à Kagami (technique, effet, geste, pack...).
+    validations:
+      required: true
+  - type: input
+    id: pack
+    attributes:
+      label: Pack concerné
+      placeholder: "ex. Kata (Naruto) ou nouveau pack"
+  - type: textarea
+    id: refs
+    attributes:
+      label: Références et règles du dépôt
+      description: >
+        Pour une technique ou un geste : références canoniques (chapitre/épisode) et vérification
+        que tous les assets utilisés sont libres de droits ou dessinés pour le projet.
